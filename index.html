@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ Gia Sư Tại Nhà</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial;
+            background-color: #f5f5f5;
+        }
+
+        /* Thay đổi hoàn toàn cấu trúc CSS và màu sắc */
+        .dau-trang {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #388E3C;
+        }
+
+        .dau-trang h1 {
+            font-size: 24px;
+        }
+
+        .lien-he-nhanh {
+            text-align: right;
+        }
+
+        .lien-he-nhanh div {
+            margin: 3px 0;
+            font-size: 14px;
+        }
+
+        /* Layout 2 cột ngang với form bên trái, dịch vụ bên phải */
+        .noi-dung {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* cot trai - form */
+        .cot-trai {
+            flex: 1;
+        }
+
+        /* cot phai - dich vu */
+        .cot-phai {
+            flex: 1;
+        }
+
+        /* hop lien he */
+        .hop-lien-he {
+            background-color: #fff9c4;
+            padding: 18px;
+            margin-bottom: 20px;
+            border-left: 5px solid #FFC107;
+        }
+
+        .hop-lien-he div {
+            margin: 7px 0;
+        }
+
+        /* form */
+        .hop-form {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 2px solid #4CAF50;
+        }
+
+        .hop-form h2 {
+            color: #4CAF50;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .o-nhap {
+            margin-bottom: 12px;
+        }
+
+        .o-nhap label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .o-nhap input,
+        .o-nhap select {
+            width: 100%;
+            padding: 8px;
+            border: 2px solid #ddd;
+        }
+
+        .nut-submit {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        /* Dùng card thay vì table */
+        .danh-sach-dich-vu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .the-dich-vu {
+            background-color: white;
+            padding: 15px;
+            border: 2px solid #ddd;
+            flex: 0 0 calc(50% - 8px);
+        }
+
+        .the-dich-vu h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .gia-tien {
+            color: #f44336;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        /* Footer đơn giản với thông tin cơ bản */
+        .chan-trang {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .chan-trang p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header ngang với logo và liên hệ -->
+    <div class="dau-trang">
+        <h1>Gia Sư Tại Nhà</h1>
+        <div class="lien-he-nhanh">
+            <div><strong>Hotline:</strong> 0938.567.234</div>
+            <div>giasutamtai@gmail.com</div>
+        </div>
+    </div>
+
+    <div class="noi-dung">
+        <div class="hop-form">
+            <h2>Đăng ký tìm gia sư</h2>
+            <form id="formDangKy">
+                <div class="o-nhap">
+                    <label>Họ tên:</label>
+                    <input type="text" id="hoTen" required>
+                </div>
+                <div class="o-nhap">
+                    <label>Số điện thoại:</label>
+                    <input type="tel" id="soDienThoai" required>
+                </div>
+                <div class="o-nhap">
+                    <label>Môn học:</label>
+                    <select id="monHoc" required>
+                        <option value="">-- Chọn môn --</option>
+                        <option value="toan">Toán</option>
+                        <option value="ly">Lý</option>
+                        <option value="hoa">Hóa</option>
+                        <option value="van">Văn</option>
+                        <option value="anh">Tiếng Anh</option>
+                    </select>
+                </div>
+                <div class="o-nhap">
+                    <label>Lớp:</label>
+                    <select id="lopHoc" required>
+                        <option value="">-- Chọn lớp --</option>
+                        <option value="6">Lớp 6</option>
+                        <option value="7">Lớp 7</option>
+                        <option value="8">Lớp 8</option>
+                        <option value="9">Lớp 9</option>
+                        <option value="10">Lớp 10</option>
+                        <option value="11">Lớp 11</option>
+                        <option value="12">Lớp 12</option>
+                    </select>
+                </div>
+                <button type="submit" class="nut-submit">Gửi yêu cầu</button>
+            </form>
+        </div>
+
+        <!-- Lưới 2 cột đơn giản, bỏ text thừa -->
+        <div class="danh-sach-dich-vu">
+            <div class="the-dich-vu">
+                <h3>Toán - Lý - Hóa (SV)</h3>
+                <p class="gia-tien">150.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Toán - Lý - Hóa (GV)</h3>
+                <p class="gia-tien">250.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Văn - Sử - Địa (SV)</h3>
+                <p class="gia-tien">140.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Văn - Sử - Địa (GV)</h3>
+                <p class="gia-tien">230.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Tiếng Anh (SV)</h3>
+                <p class="gia-tien">160.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Tiếng Anh (GV)</h3>
+                <p class="gia-tien">280.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Luyện thi THPT</h3>
+                <p class="gia-tien">350.000đ/buổi</p>
+            </div>
+
+            <div class="the-dich-vu">
+                <h3>Luyện thi Đại học</h3>
+                <p class="gia-tien">400.000đ/buổi</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thêm footer đơn giản -->
+    <div class="chan-trang">
+        <p>Trung Tâm Gia Sư Tại Nhà</p>
+        <p>Thịnh Đán, Thái Nguyên</p>
+        <p>Hotline: 0938.567.234</p>
+    </div>
+
+    <script>
+        // xu ly form
+        var formDangKy = document.getElementById('formDangKy');
+
+        formDangKy.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            var hoTen = document.getElementById('hoTen').value;
+            var soDienThoai = document.getElementById('soDienThoai').value;
+            var monHoc = document.getElementById('monHoc').value;
+            var lopHoc = document.getElementById('lopHoc').value;
+
+            alert('Cảm ơn ' + hoTen + '! Chúng tôi sẽ liên hệ qua số ' + soDienThoai + ' trong 30 phút.');
+
+            formDangKy.reset();
+        });
+    </script>
+</body>
+
+</html>
